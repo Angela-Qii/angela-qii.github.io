@@ -360,20 +360,20 @@
         <article class="feature" id="ra-story">
           <div class="story-photo">
             <img
-              src="assets/ra-photo.jpg"
-              alt="Resident Advisor community event"
+              src="assets/Elm_Team_2.JPG"
+              alt="Resident Advisor team at the University of Washington"
               loading="lazy"
               onerror="this.hidden=true;this.nextElementSibling.hidden=false"
             >
             <div class="photo-fallback" hidden>
-              ADD YOUR RA PHOTO HERE
+            ADD YOUR RA PHOTO HERE
             </div>
           </div>
 
           <p class="eyebrow">
             FEATURE 001 / RESIDENTIAL LEADERSHIP
           </p>
-          <h3>More Than a Resident Advisor</h3>
+          <h3>My Time as an RA</h3>
           <p>
             Being an RA taught me how to show up for my community and organize myself to be a good example to incoming students. It also taught me extreme patience. 
           </p>
@@ -387,15 +387,15 @@
         <article class="feature" id="winfo-story">
           <div class="story-photo">
             <img
-              src="assets/winfo-photo.jpg"
-              alt="Women in Informatics event"
+              src="assets/Winfo_Officer_Team.JPG"
+              alt="Women in Informatics officer team"
               loading="lazy"
               onerror="this.hidden=true;this.nextElementSibling.hidden=false"
             >
-            <div class="photo-fallback" hidden>
-              ADD YOUR WINFO PHOTO HERE
-            </div>
+          <div class="photo-fallback" hidden>
+            ADD YOUR WINFO PHOTO HERE
           </div>
+        </div>
 
           <p class="eyebrow">
             FEATURE 002 / WOMEN IN INFORMATICS
@@ -475,19 +475,21 @@
 
   <!-- INTERACTIVE STORY WINDOW -->
   <dialog id="story-dialog">
-    <button id="close-story"
-            class="close"
-            aria-label="Close article"
-            type="button">×</button>
 
-    <p id="story-kicker" class="eyebrow"></p>
-    <h2 id="story-title"></h2>
-    <p id="story-body"></p>
-    <p class="small">
-      Personal anecdotes and event photos
-      will be added soon.
-    </p>
-  </dialog>
+  <button id="close-story"
+          class="close"
+          aria-label="Close article"
+          type="button">×</button>
+
+  <p id="story-kicker" class="eyebrow"></p>
+
+  <h2 id="story-title"></h2>
+
+  <p id="story-body"></p>
+
+  <div id="story-gallery" class="story-gallery"></div>
+
+</dialog>
 
   <script src="script.js"></script>
 </body>
